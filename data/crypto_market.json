@@ -1,40 +1,40 @@
 {
-  "updated_at": "2026-12-20T17:04:43+00:00",
+  "updated_at": "2026-12-20T21:20:44+00:00",
   "coins": [
     {
       "rank": 1,
       "name": "Bitcoin",
       "symbol": "BTC",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price": 46775,
-      "market_cap": 941316311539,
-      "volume": 17217237266,
-      "change_1h": 0.82,
-      "change_24h": -0.83,
-      "change_7d": -2.3
+      "price": 46636,
+      "market_cap": 938414720305,
+      "volume": 16284151759,
+      "change_1h": -0.59,
+      "change_24h": -1.2,
+      "change_7d": -2.84
     },
     {
       "rank": 2,
       "name": "Ethereum",
       "symbol": "ETH",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price": 1544.54,
-      "market_cap": 188928344897,
-      "volume": 6663985786,
-      "change_1h": 0.68,
-      "change_24h": -1.11,
-      "change_7d": 4.2
+      "price": 1546.37,
+      "market_cap": 189140295539,
+      "volume": 6090916176,
+      "change_1h": -0.64,
+      "change_24h": -0.72,
+      "change_7d": 4.61
     },
     {
       "rank": 3,
       "name": "Tether",
       "symbol": "USDT",
       "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-      "price": 0.999552,
-      "market_cap": 170096423848,
-      "volume": 26517540021,
-      "change_1h": 0.01,
-      "change_24h": 0.01,
+      "price": 0.999628,
+      "market_cap": 170109797161,
+      "volume": 25106460231,
+      "change_1h": -0.01,
+      "change_24h": 0.02,
       "change_7d": 0.0
     },
     {
@@ -42,48 +42,48 @@
       "name": "USDC",
       "symbol": "USDC",
       "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-      "price": 0.999727,
-      "market_cap": 69314489588,
-      "volume": 6103211432,
-      "change_1h": 0.01,
-      "change_24h": 0.0,
-      "change_7d": 0.0
+      "price": 0.999827,
+      "market_cap": 69347321426,
+      "volume": 5935864248,
+      "change_1h": -0.01,
+      "change_24h": 0.01,
+      "change_7d": 0.01
     },
     {
       "rank": 5,
       "name": "BNB",
       "symbol": "BNB",
       "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-      "price": 452.07,
-      "market_cap": 59450520088,
-      "volume": 275273132,
-      "change_1h": 0.42,
+      "price": 450.67,
+      "market_cap": 59270099677,
+      "volume": 262397381,
+      "change_1h": -0.44,
       "change_24h": -0.75,
-      "change_7d": 0.03
+      "change_7d": 0.34
     },
     {
       "rank": 6,
       "name": "XRP",
       "symbol": "XRP",
       "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "price": 0.785146,
-      "market_cap": 50050392312,
-      "volume": 858413153,
-      "change_1h": 0.34,
-      "change_24h": -1.49,
-      "change_7d": 0.07
+      "price": 0.783559,
+      "market_cap": 49941143763,
+      "volume": 778930748,
+      "change_1h": -0.51,
+      "change_24h": -1.24,
+      "change_7d": -0.59
     },
     {
       "rank": 7,
       "name": "Solana",
       "symbol": "SOL",
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "price": 60.15,
-      "market_cap": 35841959084,
-      "volume": 1814332521,
-      "change_1h": 0.13,
-      "change_24h": -0.06,
-      "change_7d": 4.07
+      "price": 60.02,
+      "market_cap": 35765120857,
+      "volume": 1692575167,
+      "change_1h": -0.44,
+      "change_24h": -0.24,
+      "change_7d": 3.83
     },
     {
       "rank": 8,
@@ -94,7 +94,7 @@
       "market_cap": 30674188160,
       "volume": 197909,
       "change_1h": 0.95,
-      "change_24h": 2.64,
+      "change_24h": 3.28,
       "change_7d": 0.95
     },
     {
@@ -102,27 +102,43 @@
       "name": "TRON",
       "symbol": "TRX",
       "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
-      "price": 0.280794,
-      "market_cap": 26701701492,
-      "volume": 228069120,
-      "change_1h": 0.15,
-      "change_24h": -0.85,
-      "change_7d": 1.54
+      "price": 0.280533,
+      "market_cap": 26676717186,
+      "volume": 242793677,
+      "change_1h": -0.53,
+      "change_24h": -0.84,
+      "change_7d": 1.4
     },
     {
       "rank": 10,
       "name": "Hyperliquid",
       "symbol": "HYPE",
       "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "price": 66.09,
-      "market_cap": 15552186279,
-      "volume": 464919974,
-      "change_1h": 0.4,
-      "change_24h": 0.12,
-      "change_7d": 7.58
+      "price": 67.32,
+      "market_cap": 15825927404,
+      "volume": 473125889,
+      "change_1h": 0.61,
+      "change_24h": 1.07,
+      "change_7d": 9.25
     }
   ],
   "analyzed": [
+    {
+      "rank": 4,
+      "name": "USDC",
+      "symbol": "USDC",
+      "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
+      "price": 0.999827,
+      "market_cap": 69347321426,
+      "volume": 5935864248,
+      "change_1h": -0.01,
+      "change_24h": 0.01,
+      "change_7d": 0.01,
+      "score": 2,
+      "reasons": [
+        "📊 رشد ملایم (+0.01%)"
+      ]
+    },
     {
       "rank": 8,
       "name": "Figure Heloc",
@@ -132,11 +148,11 @@
       "market_cap": 30674188160,
       "volume": 197909,
       "change_1h": 0.95,
-      "change_24h": 2.64,
+      "change_24h": 3.28,
       "change_7d": 0.95,
       "score": 2,
       "reasons": [
-        "📊 رشد ملایم (+2.64%)"
+        "📊 رشد ملایم (+3.28%)"
       ]
     },
     {
@@ -144,15 +160,15 @@
       "name": "Hyperliquid",
       "symbol": "HYPE",
       "image": "https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300",
-      "price": 66.09,
-      "market_cap": 15552186279,
-      "volume": 464919974,
-      "change_1h": 0.4,
-      "change_24h": 0.12,
-      "change_7d": 7.58,
+      "price": 67.32,
+      "market_cap": 15825927404,
+      "volume": 473125889,
+      "change_1h": 0.61,
+      "change_24h": 1.07,
+      "change_7d": 9.25,
       "score": 2,
       "reasons": [
-        "📊 رشد ملایم (+0.12%)"
+        "📊 رشد ملایم (+1.07%)"
       ]
     },
     {
@@ -160,15 +176,15 @@
       "name": "Tether",
       "symbol": "USDT",
       "image": "https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661",
-      "price": 0.999552,
-      "market_cap": 170096423848,
-      "volume": 26517540021,
-      "change_1h": 0.01,
-      "change_24h": 0.01,
+      "price": 0.999628,
+      "market_cap": 170109797161,
+      "volume": 25106460231,
+      "change_1h": -0.01,
+      "change_24h": 0.02,
       "change_7d": 0.0,
       "score": 1,
       "reasons": [
-        "📊 رشد ملایم (+0.01%)"
+        "📊 رشد ملایم (+0.02%)"
       ]
     },
     {
@@ -176,61 +192,31 @@
       "name": "Ethereum",
       "symbol": "ETH",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price": 1544.54,
-      "market_cap": 188928344897,
-      "volume": 6663985786,
-      "change_1h": 0.68,
-      "change_24h": -1.11,
-      "change_7d": 4.2,
+      "price": 1546.37,
+      "market_cap": 189140295539,
+      "volume": 6090916176,
+      "change_1h": -0.64,
+      "change_24h": -0.72,
+      "change_7d": 4.61,
       "score": 0,
       "reasons": [
-        "⚠️ افت ملایم (-1.11%)"
+        "⚠️ افت ملایم (-0.72%)"
       ]
-    },
-    {
-      "rank": 4,
-      "name": "USDC",
-      "symbol": "USDC",
-      "image": "https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602",
-      "price": 0.999727,
-      "market_cap": 69314489588,
-      "volume": 6103211432,
-      "change_1h": 0.01,
-      "change_24h": 0.0,
-      "change_7d": 0.0,
-      "score": 0,
-      "reasons": []
     },
     {
       "rank": 5,
       "name": "BNB",
       "symbol": "BNB",
       "image": "https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970",
-      "price": 452.07,
-      "market_cap": 59450520088,
-      "volume": 275273132,
-      "change_1h": 0.42,
+      "price": 450.67,
+      "market_cap": 59270099677,
+      "volume": 262397381,
+      "change_1h": -0.44,
       "change_24h": -0.75,
-      "change_7d": 0.03,
+      "change_7d": 0.34,
       "score": 0,
       "reasons": [
         "⚠️ افت ملایم (-0.75%)"
-      ]
-    },
-    {
-      "rank": 6,
-      "name": "XRP",
-      "symbol": "XRP",
-      "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
-      "price": 0.785146,
-      "market_cap": 50050392312,
-      "volume": 858413153,
-      "change_1h": 0.34,
-      "change_24h": -1.49,
-      "change_7d": 0.07,
-      "score": 0,
-      "reasons": [
-        "⚠️ افت ملایم (-1.49%)"
       ]
     },
     {
@@ -238,15 +224,15 @@
       "name": "Solana",
       "symbol": "SOL",
       "image": "https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756",
-      "price": 60.15,
-      "market_cap": 35841959084,
-      "volume": 1814332521,
-      "change_1h": 0.13,
-      "change_24h": -0.06,
-      "change_7d": 4.07,
+      "price": 60.02,
+      "market_cap": 35765120857,
+      "volume": 1692575167,
+      "change_1h": -0.44,
+      "change_24h": -0.24,
+      "change_7d": 3.83,
       "score": 0,
       "reasons": [
-        "⚠️ افت ملایم (-0.06%)"
+        "⚠️ افت ملایم (-0.24%)"
       ]
     },
     {
@@ -254,15 +240,15 @@
       "name": "TRON",
       "symbol": "TRX",
       "image": "https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311",
-      "price": 0.280794,
-      "market_cap": 26701701492,
-      "volume": 228069120,
-      "change_1h": 0.15,
-      "change_24h": -0.85,
-      "change_7d": 1.54,
+      "price": 0.280533,
+      "market_cap": 26676717186,
+      "volume": 242793677,
+      "change_1h": -0.53,
+      "change_24h": -0.84,
+      "change_7d": 1.4,
       "score": 0,
       "reasons": [
-        "⚠️ افت ملایم (-0.85%)"
+        "⚠️ افت ملایم (-0.84%)"
       ]
     },
     {
@@ -270,15 +256,31 @@
       "name": "Bitcoin",
       "symbol": "BTC",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price": 46775,
-      "market_cap": 941316311539,
-      "volume": 17217237266,
-      "change_1h": 0.82,
-      "change_24h": -0.83,
-      "change_7d": -2.3,
+      "price": 46636,
+      "market_cap": 938414720305,
+      "volume": 16284151759,
+      "change_1h": -0.59,
+      "change_24h": -1.2,
+      "change_7d": -2.84,
       "score": -1,
       "reasons": [
-        "⚠️ افت ملایم (-0.83%)"
+        "⚠️ افت ملایم (-1.20%)"
+      ]
+    },
+    {
+      "rank": 6,
+      "name": "XRP",
+      "symbol": "XRP",
+      "image": "https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442",
+      "price": 0.783559,
+      "market_cap": 49941143763,
+      "volume": 778930748,
+      "change_1h": -0.51,
+      "change_24h": -1.24,
+      "change_7d": -0.59,
+      "score": -1,
+      "reasons": [
+        "⚠️ افت ملایم (-1.24%)"
       ]
     }
   ]
